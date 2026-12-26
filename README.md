@@ -109,7 +109,7 @@ exe を別の場所に移したときは、移動先で一度オンにし直し�
 
 | キー | 内容 | 例 |
 | --- | --- | --- |
-| `hotkey` | ランチャーを開くホットキー。読めない値は `Alt+Space` になります | `"Ctrl+Space"`、`"Ctrl+Alt+K"` |
+| `hotkey` | ランチャーを開くホットキー。修飾キー（Ctrl・Alt・Shift・Win）との組み合わせで、`F13`～`F24` は単独でも使えます。読めない値は `Alt+Space` になります | `"Ctrl+Space"`、`"Ctrl+Alt+K"`、`"F13"` |
 | `skin` | スキン。知らない名前は無視して今のスキンのままにします | `"keyboard"`、`"keyboard-light"`、`"midnight"`、`"terminal"`、`"sakura"` |
 | `useCustomOpener` | フォルダーを別のアプリで開くか | `true` / `false` |
 | `openerPath` | 別のアプリの実行ファイル。環境変数が使えます | `"C:\\Tools\\MyFiler.exe"` |
